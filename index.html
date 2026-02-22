@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Neha Maran| Portfolio</title>
+    <style>
+        body {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    background-image: url(bg.jpg);
+    background-size:100% 335px;
+    background-position: auto;
+    background-attachment: fixed;
+
+    
+}
+.profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 100px;
+    border: 4px solid white;
+    margin-bottom: 15px;
+    object-fit: cover;
+    position: absolute;
+    right: 100px;
+    top: 60px;
+}
+
+
+nav {
+    background-color: #111;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #34cfe4;
+   
+}
+
+section {
+    padding: 40px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 9px 4px 8px 4px gray;
+}
+#skills .container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    
+}
+
+.card {
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: scale(1.07);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    background: #dff7f4;
+    padding: 25px;
+    text-align: center;
+}
+
+.card-content h3 {
+    margin-bottom: 10px;
+    color: #0f2f35;
+   font-family: Arial, Helvetica, sans-serif;
+   font-weight: 100000;
+}
+
+.card-content p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card-content button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #0f2f35;
+    color: white;
+    cursor: pointer;
+}
+
+.card-content button:hover {
+    background: #0b2226;
+    transform: scale(1.07);
+}
+
+h2 {
+    color: #1e3a8a;
+}
+
+ul {
+    list-style-type: square;
+}
+.project {
+    background-color: #f0f8ff;
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 5px solid #1e3a8a;
+    border-radius: 5px;
+}
+.project h3 {
+    transition: color 0.3s ease;
+}
+
+.project:hover h3 {
+    color: #007bff;
+}
+.contact {
+    text-align: center;
+}
+.project {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #007bff;
+    transition: all 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.contact input,
+.contact textarea {
+    width: 60%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contact textarea {
+    height: 100px;
+}
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Neha Maran</h1>
+        <p><strong></strong><br><br>
+            
+            <i> Specializing in PCB Design </i></p>
+    </header>
+    <header>
+        <div class="profile">
+            <img src="10.jpg.jpeg" alt="Neha Maran">
+        </div>
+    </header>
+
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Motivated B.Tech undergraduate in Electronics and Communication with 
+            strong academic background and passion for technology seeking a challenging role that will 
+            allow to grow professionally.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <img src="pcb.jpg" alt=" PCB Design">
+                <div class="card-content">
+                    <h3>PCB Design</h3>
+                    <p>PCB design (Printed Circuit Board design) creates the blueprint for electrical, mechanical, and
+                        thermal, and routing, transforming schematics into functional hardware</p>
+
+                    <a href="https://en.wikipedia.org/wiki/Printed_circuit_board" target="_blank" class="btn">
+                        <button>Learn More</button></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="web.jpg" alt="Web Development">
+                <div class="card-content">
+                    <h3>Web Development</h3>
+                    <p>Web development involves creating, building, and maintaining websites that
+                        run online with key technologies including HTML, CSS, JavaScript, and various frameworks.</p>
+
+                    <a href="https://www.geeksforgeeks.org/web-tech/web-technology/" target="_blank" class="btn"><button
+                            class="web">Learn More</button></a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="embedded.jpg" alt="Embedded Systems">
+                <div class="card-content">
+                    <h3>Embedded Systems & IoT</h3>
+                    <p>An embedded system is a specialized computing device designed to perform one or a few dedicated
+                        tasks, often within a larger mechanical or electrical system.
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+
+                    <a href="https://en.wikipedia.org/wiki/Embedded_system#:~:text=An%20embedded%20system%20is%20a,larger%20mechanical%20or%20electronic%20system."
+                        target="_blank" class="btn"><button>Learn More</button></a>
+                </div>
+            </div>
+            
+
+
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+
+        <div class="project">
+            <h3>Line Detection system</h3>
+            <p><strong>Role:</strong> Designed an **LDR-based light detection system** 
+                for automated illumination control.</p>
+            <p>
+               An LDR (Light Dependent Resistor) based line detection system is a low-cost, 
+               effective method for detecting lines (usually black on a white surface) for 
+               applications like line-following robots or industrial automation. It works 
+               on the principle of photoconductivity, 
+               where the LDR's resistance changes based on the light intensity it receives
+            </p>
+            </div>
+        <div class="project">
+            <h3>Dine line navigator for sustainable smart cities</h3>
+            <p>
+            <p><strong>Role:</strong> To automatically follow a predefined path (line) without human control.</p>
+            A line follower robot is an autonomous robot that moves by detecting 
+            and following a visible line (usually black or white) on the ground. 
+            It uses sensors such as infrared (IR) sensors to sense the contrast 
+            between the line and the surface. When the robot deviates from the path, 
+            the sensors send signals to the controller, which adjusts the motor speed 
+            and direction to bring the robot back on track. The main role of a line 
+            follower robot is to provide automatic and accurate navigation without human 
+            control. It is widely used in industries, warehouses, and educational 
+            projects for material handling, 
+            guidance systems, and learning robotics concepts.
+        </div>
+        
+
+
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Enter Your Name"><br><br>
+            <input type="tel" placeholder="Enter Your Contact Number"><br><br>
+            <input type="email" placeholder="Enter Your Email Address"><br><br>
+            <textarea placeholder="Enter Your Message Here..."></textarea><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Neha Maran | All Rights Reserved</
+    </footer>
+
+</body>
+
+</html>
